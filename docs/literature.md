@@ -29,3 +29,16 @@ Read: the abstracts as served by the arXiv API (read level: **own reading of the
 | Rovelli and Vidotto 2014, arXiv:1401.6562, doi 10.1142/s0218271814420267 | collapse reaches a quantum-gravity bounce; very short in the star's time, "extremely long seen from the outside"; the object emerging **at the end of the Hawking evaporation** is larger than Planckian; no causality violation | H_C2: timing is the evaporation time |
 | Rovelli and Vidotto et al. 2017, arXiv:1708.01789 | explosive decay of **old primordial** black holes by tunnelling; radio and gamma bursts with a frequency-distance relation | H_C2: observable stated, for primordial holes |
 | Improved black hole fireworks, arXiv:1512.04566 | modifies the Haggard and Rovelli model; time scale of the final explosion "shorter than m log m in Planck units" | H_C2: an upper bound only |
+
+## Inversion of the singularity (batch 3; DOIs resolve in Crossref, **titles only read**)
+
+| ref | DOI | note |
+|---|---|---|
+| Penrose 1965, Gravitational collapse and space-time singularities | 10.1103/physrevlett.14.57 | singularity theorem (content from memory) |
+| Hawking and Penrose 1970, The singularities of gravitational collapse and cosmology | 10.1098/rspa.1970.0021 | collapse and cosmological singularities (memory) |
+| Eardley 1974, Death of white holes in the early universe | 10.1103/physrevlett.33.442 | white-hole instability, from the title |
+| Narlikar 1975, White holes and high energy astrophysics | 10.1007/bf00637001 | white-hole models as energy sources, from the title |
+| Poplawski 2010, Cosmology with torsion: an alternative to cosmic inflation | 10.1016/j.physletb.2010.09.056 | **has an erratum**, doi 10.1016/j.physletb.2011.05.047 (Crossref); gate L3-a satisfied only with the erratum recorded |
+| Smolin 1992, Did the universe evolve? | 10.1088/0264-9381/9/1/016 | cosmological natural selection (memory) |
+
+Not found in Crossref and so not cited: Novikov and Ne'eman delayed-core models of quasars (1964 to 1965).

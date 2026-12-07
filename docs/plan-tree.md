@@ -10,6 +10,7 @@ ROOT
 |    A3 H_C2: abstracts of Rovelli and Vidotto 2014, Haggard and Rovelli 2015 -> testable only if a number or observable is stated (L3-c)
 |    A4 L1: can g-dagger follow from gas cooling (Rees and Ostriker 1977; Silk 1977); asymmetric and mirror dark matter (Kaplan, Luty, Zurek 2009)
 |    A5 L2: quasar duty cycle, feedback and quenching, Smolin natural selection vs ~2 Msun neutron stars
+|    A6 H_D inverse of the singularity (owner's third idea): read Narlikar 1975 and Eardley 1974 (white holes and quasars), the singularity theorems, the torsion bounce (Poplawski 2010 with its erratum) and Smolin 1992; keep only claims that carry a number
 +-- B data: more black holes and quasar masses (iter 4)
 |    B1 virial masses for ~750k quasars (Wu and Shen 2022): find a reachable mirror, else Shen 2011 / Rakshit 2020 from another host; kill: unreachable -> T1 stays "undecided", recorded
 |    B2 more tables: rest of Kormendy and Ho, Bentz and Katz reverberation AGN, SDSS-RM H-alpha, Shen 2024 reverberation
@@ -28,7 +29,7 @@ ROOT
 |    follows lead L-1 (4 DR16Q floors above 5e10)
 +-- F T3 fuel axis (iter 8; described, not gated)
 |    quasars -> Seyferts -> LINERs -> Sgr A* -> wandering SMBH -> lone stellar holes; recompute Bondi-Hoyle values; figure with King limit
-+-- G timeline (iter 9)  timeline.csv + figure, 1e-43 s to 1e100 yr, tags MEASURED / DERIVED / HYPOTHESIS, source and read level per row
++-- G timeline (iter 9)  timeline.csv + figure, 1e-43 s to 1e100 yr, tags MEASURED / DERIVED / HYPOTHESIS, source and read level per row; add the ratio horizon density / Planck density as a column where it applies (physics.horizon_density_over_planck)
 +-- H atlas of all classes (iter 10; needs D, F)  planets, brown dwarfs, white dwarfs, neutron stars, galaxies; eta = 1 boundaries; ternary energy-share figure; mass-radius figure
 +-- I synthesis (iter 11)  H_A / H_B / H_C decided or "undecided" with the reason; final report
 ```
