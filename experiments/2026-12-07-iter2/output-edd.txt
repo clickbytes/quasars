@@ -1,0 +1,1 @@
+44 RM quasars; log lambda_Edd median -1.05, 16-84%: -1.74..-0.40, min -2.92 max 0.37
