@@ -4,3 +4,4 @@
 - 2026-12-07 iteration 2: hypothesis registered, README rewritten as a paper, figure 2, plan renumbered, repository made public.
 - 2026-12-07 MIT licence added, authorship (Pawel Potepa) credited in README and CITATION.cff, at the owner's request.
 - 2026-12-07 iteration 3 (first batch): literature ledger, H_C registered, P1 provisionally closed.
+- 2026-12-07 plan tree registered (docs/plan-tree.md).
