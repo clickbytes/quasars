@@ -1,0 +1,13 @@
+[project]
+name = "quasars"
+version = "0.1.0"
+description = "Atlas of black holes, quasars and cold bodies, and a cosmic timeline (spin-off of clickbytes/seed)"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "matplotlib", "astropy"]
+[project.optional-dependencies]
+test = ["pytest"]
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
