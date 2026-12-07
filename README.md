@@ -1,6 +1,6 @@
 # From singularity to silence: are quasars the final stage of a black hole's life?
 
-*A research repository (spin-off of [clickbytes/seed](https://github.com/clickbytes/seed)). Status: early; one data iteration and a registered hypothesis. Nothing here is peer reviewed. Every number carries a source and a read level (see [docs/framework.md](docs/framework.md)).*
+*Author and initiator: **Pawel Potepa**. A research repository, open for everyone (spin-off of [clickbytes/seed](https://github.com/clickbytes/seed)). Status: early; one data iteration and a registered hypothesis. Nothing here is peer reviewed. Every number carries a source and a read level (see [docs/framework.md](docs/framework.md)).*
 
 ## Abstract
 
@@ -70,5 +70,7 @@ pytest && python scripts/audit_docs.py
 
 Layout: `docs/` plan, hypothesis, framework, records, iteration reports; `catalogue/`; `data/<source>/README.md` (raw files are not committed); `scripts/`; `src/quasars/`; `tests/`; `figures/`; `timeline/` (planned).
 
-## Licence and citation
-No licence file has been chosen yet; until one is added, all rights are reserved by the authors. Data come from the cited public sources under their own terms (see `data/*/README.md`; licence statements marked "memory" there are to be confirmed).
+## Authorship, licence and citation
+The question, the idea and the direction of this work are by **Pawel Potepa**; the repository was built with the help of Claude (Anthropic), which is credited in the commit trailers. The work is meant for everyone.
+
+Code, text and the catalogue assembled here are under the [MIT licence](LICENSE) (copyright Pawel Potepa). Data come from the cited public sources under their own terms (see `data/*/README.md`; licence statements marked "memory" there are to be confirmed). Cite with [CITATION.cff](CITATION.cff).

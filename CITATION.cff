@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "From singularity to silence: are quasars the final stage of a black hole's life?"
+type: software
+authors:
+  - family-names: Potepa
+    given-names: Pawel
+repository-code: "https://github.com/clickbytes/quasars"
+license: MIT
+date-released: 2026-12-07
