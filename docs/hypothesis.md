@@ -22,15 +22,15 @@ The end of a black hole is Hawking evaporation. Lifetime 2.1e67 yr (1 Msun), 1.3
 |---|---|---|---|---|
 | P1 | reactivation: do dormant supermassive holes ever light up again (tidal disruption flares in quiescent galaxies, changing-look nuclei, light echoes of past activity in the Galactic centre)? | never | yes | literature, L2; **kill H_A on one secure case**. Read level of the examples I know: memory, to be verified |
 | P2 | Soltan argument: is the mass in local holes equal to the integrated quasar light divided by the radiative efficiency? | not distinguishing | not distinguishing | literature, L2. A match means quasars are an **early** stage of most massive holes, not their end |
-| P3 | maximum mass (T1): is the luminous-hole mass distribution cut off at or below King's M_max, with no luminous hole above 2.7e11 Msun? | not distinguishing | predicts the cutoff | iteration 4; needs virial-mass catalogue |
-| P4 | one Eddington-ratio axis (T3): do quasars, Seyferts, LINERs, Sgr A* and lone stellar holes line up on one fuel axis? | no single axis needed | one axis | iteration 5; descriptive. Partial look in iteration 2 (section 4) |
+| P3 | maximum mass (T1): is the luminous-hole mass distribution cut off at or below King's M_max, with no luminous hole above 2.7e11 Msun? | not distinguishing | predicts the cutoff | iteration 6; needs virial-mass catalogue |
+| P4 | one Eddington-ratio axis (T3): do quasars, Seyferts, LINERs, Sgr A* and lone stellar holes line up on one fuel axis? | no single axis needed | one axis | iteration 7; descriptive. Partial look in iteration 2 (iter-2 report) |
 | P5 | number of dark relics: are there far more massive dark holes now than quasars at their peak? | yes | yes | literature, L2 (Soltan numbers) |
 
 H_A and H_B differ only through P1 (and an argument from P2). P3 to P5 do not tell them apart; they test whether the quasar is a phase of a longer story at all.
 
 ## 4. Prior, stated honestly
 
-From what I know without having re-read it (read level memory): tidal-disruption flares in otherwise quiescent galaxies and changing-look quasars are well documented, and the Galactic centre shows X-ray reflection nebulae read as echoes of past activity. If those readings hold, H_A is already excluded in the literature and the answer to the owner's question is: **no, not the final stage; a growth-and-fuelling phase through which most massive holes pass, followed by dormancy that can end**. This is a prior from memory and decides nothing. Iteration 3 (literature) must verify it with citations and DOIs checked in Crossref.
+From what I know without having re-read it (read level memory): tidal-disruption flares in otherwise quiescent galaxies and changing-look quasars are well documented, and the Galactic centre shows X-ray reflection nebulae read as echoes of past activity. If those readings hold, H_A is already excluded in the literature and the answer to the owner's question is: **no, not the final stage; a growth-and-fuelling phase through which most massive holes pass, followed by dormancy that can end**. This is a prior from memory and decides nothing. Iteration 3 (literature, P1 first) must verify it with citations and DOIs checked in Crossref.
 
 ## 5. What would change my mind
 

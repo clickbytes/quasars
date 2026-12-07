@@ -4,12 +4,15 @@ Working title: **From singularity to silence**. Spin-off of [clickbytes/seed](ht
 
 | iter | what | seed relation | status |
 |---|---|---|---|
-| 1 | skeleton, framework, this plan; census C1: black-hole + quasar catalogue v0.1 | F5 (astrophysical scaling atlas), lead 44 | this commit, then run |
-| 2 | G0 instrument controls (three-energy cold sphere; RAR fit) | iter 112 (Chandrasekhar), iter 114 (g-dagger) | planned |
-| 3 | T2 cold bodies | iter 148 | planned |
-| 4 | T1 cutoff of black-hole masses at King's M_max | none | planned |
-| 5 | timeline v0.1, figures, T3 axis | none | planned |
-| 6 | literature L1, L2 (can run in parallel with 2 to 5) | none | planned |
+| 1 | skeleton, framework, this plan; census C1: black-hole + quasar catalogue v0.1 | F5 (astrophysical scaling atlas), lead 44 | done (gate C1-e failed on strict reading, N1) |
+| 2 | research form: hypothesis registered (`hypothesis.md`), README as a paper, partial Eddington axis (figure 2); repository made public | none | done (owner's decision 2026-12-07) |
+| 3 | literature L2 first for P1 (reactivation of dormant holes), P2 (Soltan), then L1; DOIs checked in Crossref | none | planned |
+| 4 | G0 instrument controls (three-energy cold sphere; RAR fit) | iter 112, iter 114 | planned |
+| 5 | T2 cold bodies | iter 148 | planned |
+| 6 | T1 cutoff of black-hole masses at King's M_max | none | planned |
+| 7 | timeline v0.1, figures, T3 axis | none | planned |
+
+Renumbered on 2026-12-07 at the owner's request: the hypothesis "are quasars the final stage of a black hole?" became iteration 2; the items that were 2 to 6 moved to 4 to 7 plus the literature pass as 3. The section headings below keep their original names ("Iteration 2: G0" is now iteration 4, and so on).
 
 ## Iteration 1: census C1 (described, not gated as physics; gated as data integrity)
 
