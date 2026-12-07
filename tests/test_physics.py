@@ -32,3 +32,13 @@ def test_king_central_value():      # memory-level formula: central value equals
 def test_horizon_compactness():
     m = 10.0
     assert np.isclose(p.compactness(m, p.r_schwarzschild(m)), 0.5)
+
+
+def test_horizon_density_scales_inverse_square():  # exact scaling M^-2
+    r = p.horizon_density_over_planck(np.array([1.0, 10.0, 1e9]))
+    assert np.isclose(r[0] / r[1], 100.0) and np.isclose(r[1] / r[2], 1e16)
+
+
+def test_horizon_density_values():                  # own arithmetic recorded in docs/hypothesis.md section 9
+    assert np.isclose(p.horizon_density_over_planck(1e9), 3.57e-96, rtol=0.01)
+    assert np.isclose(p.planck_density(), 5.155e96, rtol=0.01)

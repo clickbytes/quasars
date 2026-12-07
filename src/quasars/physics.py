@@ -63,3 +63,15 @@ def lbol_from_mi_z2(m_i):
     d10 = 10 * C.parsec
     l_nu = 4 * np.pi * d10**2 * 10 ** (-0.4 * (m_i + 48.6)) * 1e-3 * 1e0  # erg/s/cm2/Hz -> W/m2/Hz (1e-7 / 1e-4 = 1e-3)
     return BC_I_Z2 * NU_I_Z2 * l_nu * 1.0
+
+
+def planck_density():
+    """c^5 / (hbar G^2) [kg/m^3]."""
+    return c**5 / (hbar * G**2)
+
+
+def horizon_density_over_planck(m_msun):
+    """Mean density inside the Schwarzschild radius, M / (4/3 pi r_s^3), divided by the Planck density. Scales as M^-2."""
+    m = np.asarray(m_msun) * M_SUN
+    rs = r_schwarzschild(m_msun)
+    return m / (4 / 3 * np.pi * rs**3) / planck_density()

@@ -14,3 +14,7 @@ Plan: [`iter-3.md`](iter-3.md). Ledger: [`../literature.md`](../literature.md). 
 - L3-c for H_C2: the Planck-star timing is the end of evaporation (2.1e94 yr for 1e9 Msun), so it cannot fuel quasars; the stated observable concerns primordial holes. The improved-fireworks time bound (m log m) is abstract-only and not used.
 - One DOI added (Mrk 1018, resolves in Crossref); one source cited by arXiv id only (flare follow-up, DOI to check). Full texts are still unread; claims above are limited to what the abstracts say.
 - Next batch: Soltan (A2) with sources fetched by script; then A4 (L1) and A5 (L2).
+
+## Batch 3 (2026-12-07): the owner's third idea, an inverse of the singularity
+
+Registered as H_D in `../hypothesis.md` section 9 with four precise meanings (white hole, past singularity, bounce, new universe). Six references verified in Crossref (titles only read); one has an erratum (Poplawski 2010), recorded. New derived number: mean density inside the horizon over the Planck density, 3.6e-96 for 1e9 Msun (tested). Nothing was tested against data: no source read states an observable. Plan tree node A6 added.
