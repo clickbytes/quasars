@@ -4,7 +4,7 @@
 
 ## Abstract
 
-Quasars are the brightest persistent sources in the universe, and black holes are what powers them. We ask whether the quasar is the **final stage** of a black hole's life. We separate three readings of "final" (end of existence, last luminous stage, end of the growth phase), register predictions and kill conditions before testing ([docs/hypothesis.md](docs/hypothesis.md)), and assemble one catalogue of black holes and quasars with the provenance of every mass ([catalogue/](catalogue/catalogue.md)). So far: (i) from constants alone, the quasar phase is about 1e-87 of the Hawking lifetime of a 1e9 solar-mass hole, so the quasar cannot be the end of a black hole's existence; (ii) the catalogue holds 977 objects with published masses and 748,718 SDSS quasars with an Eddington floor on mass; (iii) the test that separates "last luminous stage" from "phase that can relight" (reactivation of dormant holes) is a literature check not yet done. The prior from memory favours "a phase set by fuel", not "final stage"; it decides nothing.
+Quasars are the brightest persistent sources in the universe, and black holes are what powers them. We ask whether the quasar is the **final stage** of a black hole's life. We separate three readings of "final" (end of existence, last luminous stage, end of the growth phase), register predictions and kill conditions before testing ([docs/hypothesis.md](docs/hypothesis.md)), and assemble one catalogue of black holes and quasars with the provenance of every mass ([catalogue/](catalogue/catalogue.md)). So far: (i) from constants alone, the quasar phase is about 1e-87 of the Hawking lifetime of a 1e9 solar-mass hole, so the quasar cannot be the end of a black hole's existence; (ii) the catalogue holds 977 objects with published masses and 748,718 SDSS quasars with an Eddington floor on mass; (iii) the test that separates "last luminous stage" from "phase that can relight" (reactivation of dormant holes) is a literature check not yet done. Reading the abstracts of the key papers shows that dormant holes do relight (tidal disruptions, changing-look nuclei), which excludes the strong "final stage" claim and favours "a phase set by fuel".
 
 ## 1. Question and hypotheses
 
@@ -13,9 +13,9 @@ Owner's question: what is the relation between quasars and black holes, and can 
 | | claim | status |
 |---|---|---|
 | R1 end of existence | the quasar phase is the end of the hole | **excluded by constants** (section 3.1) |
-| H_A, R2 last luminous stage | after the quasar phase the hole stays dark for ever | open; killed by one secure reactivation case (P1) |
-| H_B, R3 phase set by fuel | luminous while fed, dark when starved, may relight; above a maximum mass no luminous disc forms (King) | open; favoured by prior (memory) |
-| H_C (owner, second) | H_C1 a star torn apart outside the horizon relights a dormant hole; H_C2 matter returns from inside the horizon (bounce) | H_C1 supported provisionally (tidal disruptions, titles verified); H_C2 not testable yet ([hypothesis section 7](docs/hypothesis.md)) |
+| H_A, R2 last luminous stage | after the quasar phase the hole stays dark for ever | **excluded as stated** (iteration 3b: dormant holes do relight; abstract-level reading) |
+| H_B, R3 phase set by fuel | luminous while fed, dark when starved, may relight; above a maximum mass no luminous disc forms (King) | supported (abstract-level); the Soltan link (P2) still to do |
+| H_C (owner, second) | H_C1 a star torn apart outside the horizon relights a dormant hole; H_C2 matter returns from inside the horizon (bounce) | H_C1 supported provisionally (tidal disruptions, titles verified); H_C2 excluded as quasar fuel by timescale in the Planck-star version, open for primordial holes ([hypothesis sections 7 and 8](docs/hypothesis.md)) |
 | H0 | no common engine-plus-fuel axis; different kinds of object | tested only descriptively (section 3.3) |
 
 Predictions P1 to P5, kill conditions and priors: [docs/hypothesis.md](docs/hypothesis.md), registered before the tests.

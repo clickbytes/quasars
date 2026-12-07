@@ -14,3 +14,18 @@ DOI check = resolves in Crossref, record returned, no update-to/retraction relat
 | Haggard and Rovelli 2015, Phys. Rev. D 92, 104020: Quantum-gravity effects outside the horizon spark black to white hole tunneling | 10.1103/PhysRevD.92.104020 | H_C | proposal of black-to-white-hole transition (arXiv title: "Black hole fireworks") |
 
 Not found in Crossref and therefore not cited: the Galactic-centre echo prediction by Sunyaev and collaborators (1993); search again by exact title before citing.
+
+## Abstract-level reading, 2026-12-07 (batch 2)
+
+Read: the abstracts as served by the arXiv API (read level: **own reading of the abstract**; full texts not read). Quoted figures are from those abstracts.
+
+| ref (arXiv / DOI) | what the abstract says | used for |
+|---|---|---|
+| Gezari 2021, arXiv:2104.14580, doi 10.1146/annurev-astro-111720-030029 | stars torn apart by a massive hole "probing otherwise dormant MBHs"; first found in ROSAT archives in the 1990s; census of 56 events in the literature | P1: dormant holes light up |
+| Gezari et al. 2003 follow-up of three flare galaxies, arXiv:astro-ph/0304063 (DOI not yet checked) | large-amplitude X-ray flares (1e42 to 1e44 erg/s, months) in galaxies with no Seyfert activity in ground-based spectra; follow-up a decade later of three of them | P1: flares from previously quiet nuclei. Cited by arXiv id only; DOI to check |
+| LaMassa et al. 2015, arXiv:1412.2136, doi 10.1088/0004-637X/800/2/144 | a z = 0.31 quasar went from Type 1 to Type 1.9 between 2000 and 2010, flux dropped by a factor 6, no obscuration signature | P1: state changes of an active nucleus on year timescales |
+| Mrk 1018 Fe K-alpha paper, arXiv:1703.07410, doi 10.3847/1538-4357/aa68df (DOI resolves in Crossref; title not re-checked beyond the arXiv record) | Mrk 1018 went from Type 1.9 to Type 1 (1979 to 1984) and back to 1.9 (2015); X-ray flux fell by an order of magnitude | P1: one nucleus switching on and off |
+| Ponti et al. 2010, arXiv:1003.2001, doi 10.1088/0004-637X/714/1/732 | reflection (Fe K-alpha) from Galactic Centre molecular clouds with an apparent superluminal light front; echoes read as a brighter past | P1 (past activity of a now-dim hole); the abstract excerpt read does not give the past luminosity |
+| Rovelli and Vidotto 2014, arXiv:1401.6562, doi 10.1142/s0218271814420267 | collapse reaches a quantum-gravity bounce; very short in the star's time, "extremely long seen from the outside"; the object emerging **at the end of the Hawking evaporation** is larger than Planckian; no causality violation | H_C2: timing is the evaporation time |
+| Rovelli and Vidotto et al. 2017, arXiv:1708.01789 | explosive decay of **old primordial** black holes by tunnelling; radio and gamma bursts with a frequency-distance relation | H_C2: observable stated, for primordial holes |
+| Improved black hole fireworks, arXiv:1512.04566 | modifies the Haggard and Rovelli model; time scale of the final explosion "shorter than m log m in Planck units" | H_C2: an upper bound only |
