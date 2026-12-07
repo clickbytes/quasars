@@ -1,0 +1,1 @@
+Run order: `scripts/fetch_gwosc.py data/gwosc`; `scripts/fetch_kh13.py data/kormendy_ho_2013`; `scripts/fetch_sdssrm.py data/sdssrm_grier2017`; download DR16Q_v4.fits (see `data/sdss_dr16q/README.md`); `scripts/build_catalogue.py`; `scripts/check_gates.py` (output in `output-gates.txt`); `scripts/make_fig_masses.py`.

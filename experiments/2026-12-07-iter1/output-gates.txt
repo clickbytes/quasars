@@ -1,0 +1,10 @@
+C1-a provenance: PASS  977 rows, missing fields: 0
+C1-b recomputation: PASS  max rel diff of L_Edd 4.88e-06 (stored with 6 sig. figs); flagged out-of-range rows: 2
+C1-c duplicates: PASS  2 objects in 2+ sources (name match only; position match not possible without coordinates in anchor/KH13 rows); conflicts >0.5 dex: 0
+   anchor SGRA* [4300000.0] published 4300000.0
+   anchor M87 [6150000000.0, 6500000000.0] published 6500000000.0
+   GW150914 remnant [61.5] (memory: ~62)
+   Cyg X-1 [21.2]
+   SDSS-RM: reverberation vs single-epoch virial (same table), n=44: median offset -0.30 dex, rms scatter 0.57 dex; within 0.5 dex: 25
+C1-d anchors: PASS  anchors agree (Sgr A* anchor is typed, so its check is circular; M87 table-vs-EHT and GW150914 download-vs-memory are real); SDSS-RM ok
+C1-e reach (classes >=50 rows; quasar table >=1e5): FAIL  rows by class {'quasar': 45, 'smbh': 50, 'stellar_bh': 882}; quasar floors 744873; measured quasar masses in catalogue: 45 (strict reading of the gate needs >=50 per class)
