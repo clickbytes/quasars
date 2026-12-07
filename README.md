@@ -15,6 +15,7 @@ Owner's question: what is the relation between quasars and black holes, and can 
 | R1 end of existence | the quasar phase is the end of the hole | **excluded by constants** (section 3.1) |
 | H_A, R2 last luminous stage | after the quasar phase the hole stays dark for ever | open; killed by one secure reactivation case (P1) |
 | H_B, R3 phase set by fuel | luminous while fed, dark when starved, may relight; above a maximum mass no luminous disc forms (King) | open; favoured by prior (memory) |
+| H_C (owner, second) | H_C1 a star torn apart outside the horizon relights a dormant hole; H_C2 matter returns from inside the horizon (bounce) | H_C1 supported provisionally (tidal disruptions, titles verified); H_C2 not testable yet ([hypothesis section 7](docs/hypothesis.md)) |
 | H0 | no common engine-plus-fuel axis; different kinds of object | tested only descriptively (section 3.3) |
 
 Predictions P1 to P5, kill conditions and priors: [docs/hypothesis.md](docs/hypothesis.md), registered before the tests.

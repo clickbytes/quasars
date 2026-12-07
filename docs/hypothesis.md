@@ -38,3 +38,18 @@ A secure case of a luminous hole above 2.7e11 Msun (kills the King-type cutoff);
 
 ## 6. Limits
 Section 2 uses Hawking lifetimes with no greybody factors and no accretion of the CMB; they are order-of-magnitude. A quasar phase could recur many times; the sum of all active time is still some 1e-80 of the lifetime. King's formula is memory-level; no gate may use it until its equation numbers are read.
+
+## 7. H_C: the owner's second hypothesis (registered 2026-12-07, after iteration 2)
+
+Owner's words (translated): *dormant black holes can flare up again, exactly so; but is it a hypothesis that there is a boundary of the singularity where a star can become a quasar and spit gas out anew?*
+
+H_C separates into two claims that must not be mixed:
+
+| | claim | status |
+|---|---|---|
+| H_C1 | a star near a dormant hole is torn apart **outside the horizon**, its gas is partly thrown out and partly accreted, and the hole lights up | the tidal-disruption mechanism (Rees 1988; Gezari 2021; ledger in [`literature.md`](literature.md)). Provisionally closed in favour of reactivation (title-verified); a star does not *become* a quasar, it is fuel for a hole that is already supermassive |
+| H_C2 | matter returns **from inside the horizon or the singularity** (a boundary where collapse turns around: bounce, black-to-white-hole transition) and is the gas of a new quasar phase | in classical general relativity impossible: no signal leaves the horizon and the singularity lies in the future. Quantum-gravity proposals exist (Rovelli and Vidotto 2014; Haggard and Rovelli 2015) but those papers, as I know them, discuss other signatures (for example bursts from small primordial holes), not quasars. Read level: titles only. **Described, not gated; not testable with this repository's data until a source states an observable** (L3-c) |
+
+Argument against H_C2 as the source of quasar light, from the data already in the catalogue (to be made quantitative in iteration 3, using Soltan 1982 and the local black-hole mass density): the Soltan argument compares the integrated quasar light with the mass now sitting in local holes and finds them consistent for a radiative efficiency of order 0.1 (memory). If so, the light is paid for by mass falling **in** (accretion), not by matter coming out. Jets and winds of quasars are launched from the disc and its magnetic field outside the horizon; the hole's own matter does not leave.
+
+Kill/decision rule: H_C2 becomes testable only if a published model gives (a) a delay or mass scaling for the return, or (b) an observable such as ejecta composition or timing that an accretion picture cannot give. Absent that, it is recorded as an open speculation, as seed does with unfalsifiable functions (seed iteration 157).
