@@ -72,6 +72,19 @@ pytest && python scripts/audit_docs.py
 
 Layout: `docs/` plan, hypothesis, framework, records, iteration reports; `catalogue/`; `data/<source>/README.md` (raw files are not committed); `scripts/`; `src/quasars/`; `tests/`; `figures/`; `timeline/` (planned).
 
+<!-- related:start · generated from the relations registry of clickbytes/clickbytes; do not edit -->
+## Related projects
+
+Projects of the same lab that this one continues, uses or is used by. The list is generated from [`relations.toml`](https://github.com/clickbytes/clickbytes/blob/main/relations.toml); the terms are in the [glossary](https://github.com/clickbytes/clickbytes/blob/main/GLOSSARY.md).
+
+| Project | Relation | What it means here |
+|---|---|---|
+| [SEED](https://github.com/clickbytes/SEED) | is a spin-off of | Started from the owner's question inside SEED and moved to its own repository. |
+| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | sibling of | Held as a submodule of the proposal; no results flow either way yet. |
+| [HRCM (time-matters)](https://github.com/clickbytes/time-matters) | sibling of | Siblings through SEED; no direct link between the two programmes. |
+
+<!-- related:end -->
+
 ## Authorship, licence and citation
 The question, the idea and the direction of this work are by **Pawel Potepa**; the repository was built with the help of Claude (Anthropic), which is credited in the commit trailers. The work is meant for everyone.
 
