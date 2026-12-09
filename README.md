@@ -80,7 +80,7 @@ Projects of the same lab that this one continues, uses or is used by. The list i
 | Project | Relation | What it means here |
 |---|---|---|
 | [SEED](https://github.com/clickbytes/SEED) | is a spin-off of | Started from the owner's question inside SEED and moved to its own repository. |
-| [THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY) | sibling of | Held as a submodule of the proposal; no results flow either way yet. |
+| [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) | sibling of | Held as a submodule of the proposal; no results flow either way yet. |
 | [HRCM (time-matters)](https://github.com/clickbytes/time-matters) | sibling of | Siblings through SEED; no direct link between the two programmes. |
 
 <!-- related:end -->
