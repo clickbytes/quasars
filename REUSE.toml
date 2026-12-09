@@ -1,0 +1,33 @@
+version = 1
+
+# Everything written for this project is CC0 1.0 (see LICENSE).
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "NOASSERTION"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Third-party material keeps its own licence. One block per folder.
+[[annotations]]
+path = "data/kormendy_ho_2013/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Kormendy and Ho (2013), Annual Review of Astronomy and Astrophysics 51, 511, arXiv:1304.7762"
+SPDX-License-Identifier = "LicenseRef-arXiv-nonexclusive-table-values"
+
+[[annotations]]
+path = "data/sdssrm_grier2017/**"
+precedence = "override"
+SPDX-FileCopyrightText = "Grier et al. (2017), arXiv:1711.03114"
+SPDX-License-Identifier = "LicenseRef-arXiv-nonexclusive-table-values"
+
+[[annotations]]
+path = "data/gwosc/**"
+precedence = "override"
+SPDX-FileCopyrightText = "GWOSC; LIGO–Virgo–KAGRA collaborations"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "data/sdss_dr16q/**"
+precedence = "override"
+SPDX-FileCopyrightText = "SDSS DR16Q (Lyke et al. 2020)"
+SPDX-License-Identifier = "LicenseRef-not-verified"

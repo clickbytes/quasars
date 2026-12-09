@@ -85,7 +85,13 @@ Projects of the same lab that this one continues, uses or is used by. The list i
 
 <!-- related:end -->
 
-## Authorship, licence and citation
+## Authorship and citation
 The question, the idea and the direction of this work are by **Pawel Potepa**; the repository was built with the help of Claude (Anthropic), which is credited in the commit trailers. The work is meant for everyone.
 
-Code, text and the catalogue assembled here are under the [MIT licence](LICENSE) (copyright Pawel Potepa). Data come from the cited public sources under their own terms (see `data/*/README.md`; licence statements marked "memory" there are to be confirmed). Cite with [CITATION.cff](CITATION.cff).
+Cite with [CITATION.cff](CITATION.cff).
+
+## Licence
+
+Public domain. Everything written for this project (text, data and code) is dedicated to the public domain under [CC0 1.0](LICENSE): no rights are claimed, and anyone may copy, change and use it for any purpose without asking. Third-party material keeps its own licence; it is listed in [`CREDITS.md`](CREDITS.md) and marked file by file in [`REUSE.toml`](REUSE.toml).
+
+If you think I deserve a contribution, please put my name somewhere in credits list. That should warm my heart <3
