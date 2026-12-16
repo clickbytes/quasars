@@ -125,3 +125,14 @@ Four DR16Q quasars have an Eddington floor above 5e10 Msun; the largest is 7.2e1
 - **The self-consistent M_max.** With the spin entering through both R_ISCO and eta, M_max is 3.6e10 at a = 0, 6.6e10 at a = 0.6 and 3.1e11 at a = 0.998. King's normalisation, 5e10 at "a ~ 0.6", lies 25 % below this a = 0.6 value. The difference is recorded, not resolved; his f5(a) and eta(a) relations (King and Pringle 2006) have not been read.
 - **What it says.** H_E survives lead L-1. The four floors ask only for a moderate prograde spin, or for a floor near its lower uncertainty. A virial mass well above the floor (B1) would be the real test: M = floor/lambda with lambda < 1 raises the needed spin quickly.
 
+### 10.4 Prior work and citation (2026-12-16, after a search)
+
+- **Citation.** A. King, *How big can a black hole grow?*, MNRAS Letters 456, L109–L112 (2016), doi 10.1093/mnrasl/slv186, arXiv:1511.08502. These details come from a search (repository records and the arXiv page); section 10 had them from memory before.
+- **H_E's main claim is King's.** His abstract says (search summary): "Black holes can in principle grow their masses above M_max by non-luminous means such as mergers with other holes, but cannot become luminous accretors again." So the statement "for holes above M_max the quasar phase was the last luminous stage" is not new.
+- **What section 10 adds:**
+  - the reading of the owner's idea as Toomre's pressure-against-self-gravity criterion;
+  - the own derivation of Eq. 6 (E1);
+  - the Hills-mass scale for tidal relighting (E2, E4);
+  - the spin the four L-1 quasars need (E5).
+  None of these is claimed as new either; E2 is Yao et al.'s Eq. 6 as well.
+
