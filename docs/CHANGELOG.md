@@ -20,3 +20,5 @@
 - 2026-12-16 H_E 10.7: a Gaussian scatter model expects 0.4 to 0.8 masses above M_max(a = 0) against 16 observed, but the tail at fixed L_bol is 10 to 200 times heavier than Gaussian in both C IV and Mg II, so the model is rejected and the 20 are neither shown real nor shown artefact. scripts/bias_model.py.
 
 - 2026-12-16 H_E 10.8: 9 of the 18 measurable high-mass candidates have a line equivalent width below 10 A against 0 of 24 controls: their catalogue masses come from featureless spectra or failed fits. scripts/line_check.py, catalogue/line_check_2026-12-16.csv.
+
+- 2026-12-16 H_E 10.9: the repository's M_I-based L_bol is +0.50 dex (spread 0.20) above the Wu and Shen catalogue L_bol for 748,573 quasars, at all redshifts; the E5 floors are on that scale; cause not found (SIRA A171).
