@@ -7,3 +7,5 @@
 - 2026-12-07 plan tree registered (docs/plan-tree.md).
 - 2026-12-07 iteration 3 batch 2: abstracts read; H_A (strong form) excluded; H_C2 timescale argument.
 - 2026-12-07 iteration 3 batch 3: H_D registered; horizon_density_over_planck added; plan tree A6.
+- 2026-12-16 H_E registered (owner's fourth idea: pressure no longer holds the mass; King limit and Hills mass), predictions E1 to E4 before the computation.
+- 2026-12-16 H_E E1, E2 held: King's Eq. 6 reproduced from Eqs. 4 and 5 (5.12e10 Msun; 2.72e11 at f5 = 0.2); Hills mass 1.14e8 Msun; King's Eq. 5 number is 4 % above 5GM/c^2 (recorded). King read at the agent-HTML level.

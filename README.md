@@ -17,6 +17,7 @@ Owner's question: what is the relation between quasars and black holes, and can 
 | H_B, R3 phase set by fuel | luminous while fed, dark when starved, may relight; above a maximum mass no luminous disc forms (King) | supported (abstract-level); the Soltan link (P2) still to do |
 | H_C (owner, second) | H_C1 a star torn apart outside the horizon relights a dormant hole; H_C2 matter returns from inside the horizon (bounce) | H_C1 supported provisionally (tidal disruptions, titles verified); H_C2 excluded as quasar fuel by timescale in the Planck-star version, open for primordial holes ([hypothesis sections 7 and 8](docs/hypothesis.md)) |
 | H_D (owner, third) | the singularity has an inverse (white hole, past singularity, bounce, new universe) | registered as a research direction; no test until a source gives a number ([hypothesis section 9](docs/hypothesis.md)) |
+| H_E (owner, fourth) | pressure no longer holds the mass: above King's M_max (5e10 to 2.7e11 Msun) Toomre's Q < 1 outside the innermost orbit, no luminous disc forms, and the quasar phase was the hole's last luminous stage; tidal relighting stops above the Hills mass (1.1e8 Msun for the Sun) | E1, E2 held (King's Eq. 6 reproduced, Hills mass derived); data test E4 open, leads L-1 and L-2 ([hypothesis section 10](docs/hypothesis.md)) |
 | H0 | no common engine-plus-fuel axis; different kinds of object | tested only descriptively (section 3.3) |
 
 Predictions P1 to P5, kill conditions and priors: [docs/hypothesis.md](docs/hypothesis.md), registered before the tests.

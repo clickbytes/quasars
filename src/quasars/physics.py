@@ -45,12 +45,38 @@ def compactness(m_msun, r_m):
 
 
 def king_mmax_msun(alpha_01=1.0, eta_01=1.0, lam=1.0, f5=1.0):
-    """King (2016) maximum luminous mass, M_max = 5e10 a^(7/13) eta^(4/13) lam^(-4/13) f5^(-27/26) Msun.
-    READ LEVEL: memory (task statement). Equation number NOT yet verified; no gate may use this until it is (plan, iteration 4)."""
+    """King (2016) maximum luminous mass, his Eq. 6: M_max = 5e10 a^(7/13) eta^(4/13) lam^(-4/13) f5^(-27/26) Msun.
+    READ LEVEL: agent's reading of the arXiv HTML (v2, 2026-12-16), Eqs. 4 to 6; reproduced from Eqs. 4 and 5 by
+    king_mmax_derived (H_E, E1). Not yet own reading of the journal PDF."""
     return 5e10 * alpha_01 ** (7 / 13) * eta_01 ** (4 / 13) * lam ** (-4 / 13) * f5 ** (-27 / 26)
 
 
-KING_ABSOLUTE_MAX_MSUN = 2.7e11  # memory, same caveat
+KING_ABSOLUTE_MAX_MSUN = 2.7e11  # King 2016 section 2.2 (maximal prograde spin, a = 1); same read level as Eq. 6
+
+
+def king_rsg_cm(m_msun, alpha_01=1.0, eta_01=1.0, lam=1.0):
+    """Self-gravity radius of a standard AGN disc, King 2016 Eq. 4 (after Collin-Souffrin and Dumont 1990, not read):
+    R_sg = 3e16 alpha^(14/27) eta^(8/27) lam^(-8/27) M8^(1/27) cm. Outside it Toomre's Q falls below 1."""
+    return 3e16 * alpha_01 ** (14 / 27) * eta_01 ** (8 / 27) * lam ** (-8 / 27) * (np.asarray(m_msun) / 1e8) ** (1 / 27)
+
+
+def king_isco_cm(m_msun, f5=1.0):
+    """Innermost stable orbit, King 2016 Eq. 5: R_ISCO = 5 f5 G M / c^2 (7.7e13 M8 f5 cm; f5 = 1 near spin 0.6)."""
+    return 5 * f5 * G * np.asarray(m_msun) * M_SUN / c**2 * 100.0
+
+
+def king_mmax_derived(alpha_01=1.0, eta_01=1.0, lam=1.0, f5=1.0):
+    """Own derivation (H_E, E1): the mass at which R_ISCO = R_sg, solved exactly from Eqs. 4 and 5 as written above."""
+    k = 3e16 * alpha_01 ** (14 / 27) * eta_01 ** (8 / 27) * lam ** (-8 / 27) / (5 * f5 * G * 1e8 * M_SUN / c**2 * 100.0)
+    return 1e8 * k ** (27 / 26)
+
+
+def hills_mass_msun(r_star_rsun=1.0, m_star_msun=1.0):
+    """Hills mass (H_E, E2): tidal radius R* (M/M*)^(1/3) equal to the horizon 2GM/c^2 (non-spinning, order-unity
+    factors dropped): M_H = (R* c^2 / 2G)^(3/2) / M*^(1/2). Above it the star is swallowed whole, with no flare."""
+    r = r_star_rsun * 6.957e8
+    m_star = m_star_msun * M_SUN
+    return (r * c**2 / (2 * G)) ** 1.5 / np.sqrt(m_star) / M_SUN
 
 # Bolometric correction used for the DR16Q floor (memory: Richards et al. 2006 / Shen et al. 2011 value at 3000 A; ~0.2 dex uncertain)
 BC_I_Z2 = 5.15

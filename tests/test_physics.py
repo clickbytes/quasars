@@ -42,3 +42,26 @@ def test_horizon_density_scales_inverse_square():  # exact scaling M^-2
 def test_horizon_density_values():                  # own arithmetic recorded in docs/hypothesis.md section 9
     assert np.isclose(p.horizon_density_over_planck(1e9), 3.57e-96, rtol=0.01)
     assert np.isclose(p.planck_density(), 5.155e96, rtol=0.01)
+
+
+def test_king_eq6_follows_from_eqs_4_and_5():      # H_E, E1: exponents and prefactor of Eq. 6 from R_sg = R_ISCO
+    base = p.king_mmax_derived()
+    assert 4e10 < base < 6e10
+    for kw, expo in (("alpha_01", 7 / 13), ("eta_01", 4 / 13), ("lam", -4 / 13), ("f5", -27 / 26)):
+        assert np.isclose(p.king_mmax_derived(**{kw: 2.0}) / base, 2.0 ** expo, rtol=1e-12)
+    m = p.king_mmax_derived()
+    assert np.isclose(p.king_rsg_cm(m), p.king_isco_cm(m), rtol=1e-9)
+
+
+def test_isco_matches_king_eq5_number():          # King writes 7.7e13 M8 f5 cm; 5 GM/c^2 is 7.38e13: 4 % apart (hypothesis section 10)
+    assert np.isclose(p.king_isco_cm(1e8), 7.7e13, rtol=0.05) and not np.isclose(p.king_isco_cm(1e8), 7.7e13, rtol=0.03)
+
+
+def test_hills_mass_of_the_sun():                 # H_E, E2: about 1e8 Msun
+    assert 0.33e8 < p.hills_mass_msun() < 3e8
+    assert np.isclose(p.hills_mass_msun(8.0, 1.0) / p.hills_mass_msun(), 8.0 ** 1.5)   # a giant is torn apart by heavier holes
+
+
+def test_no_disc_above_king_mass():               # failure test: above M_max the disc lies wholly outside R_sg
+    m = 1.01 * p.king_mmax_derived()
+    assert p.king_isco_cm(m) > p.king_rsg_cm(m)

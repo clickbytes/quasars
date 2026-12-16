@@ -76,3 +76,28 @@ Owner's words (translated): *perhaps the singularity can have an opposite or an 
 What the constants say now (DERIVED; `physics.horizon_density_over_planck`, tested): the mean density inside the horizon over the Planck density is 3.6e-80 for 10 Msun, 2.2e-91 for 4e6 Msun, 3.6e-96 for 1e9 Msun (it scales as M^-2; the 1e9 Msun hole has a mean density of about 18 kg per cubic metre). A quantum-gravity bounce whose onset is set by energy density (Planck-star abstract) therefore needs the very centre, not the horizon region, and for supermassive holes the ratio is the smallest of all. This does not exclude D1 to D4; it says that nothing about the quasar phase of a supermassive hole needs them.
 
 Standing of the idea: a legitimate research direction, not a result. It fits the project's guiding picture: structure sits where a dimensionless ratio crosses 1, and the Planck-density ratio is one such ratio at the two ends of the timeline. Historical caution: white-hole models of quasars existed and the accretion picture replaced them (memory; to be checked by reading Narlikar 1975 and Eardley 1974). Kill/decision rule, as for H_C2: an inverse is taken up as a test only when a source states a number or an observable that this repository's data can contradict; otherwise it is recorded as open speculation, as seed did (iteration 157).
+
+## 10. H_E: the owner's fourth idea, where pressure no longer holds the mass (registered 2026-12-16, before the computation)
+
+Owner's words (translated): *I have the impression it would explain the existence of quasars: there is mass there and the tensor no longer withstands it (pressure), and the quasar is the last stage of a black hole's life.*
+
+Precise form. An accretion disc shines only where its own pressure holds it against its self-gravity. The criterion is Toomre's: Q = c_s Omega/(pi G Sigma) > 1, a dimensionless balance ratio of the kind this repository uses (framework, ratio eta). Where Q < 1, the gas forms stars instead of a luminous disc. King 2016 (MNRAS 456, L109; arXiv:1511.08502) puts the self-gravity radius R_sg of a standard disc (his Eq. 4) against the innermost stable orbit (Eq. 5). Above M_max (Eq. 6) the whole disc would lie outside R_sg, so no luminous disc forms. Read level of King's equations: the agent's reading of the arXiv HTML (v2), 2026-12-16; his Eq. 4 is taken from Collin-Souffrin and Dumont 1990 and King and Pringle 2007, which have not been read.
+
+**H_E.** A hole that grows past M_max, by gas swallowed whole or by mergers, can never again be a quasar. For such holes the quasar phase was the last luminous stage. The owner's "final stage" holds then, but only above a mass, and the cause is pressure failing against self-gravity, not the end of the hole. A second, independent mass scale acts on reactivation by tidal disruption (H_C1). Above the Hills mass a Sun-like star crosses the horizon before it is torn apart and gives no flare.
+
+| id | prediction, written before the computation | kill |
+|---|---|---|
+| E1 | an own derivation from King's Eqs. 4 and 5 (R_sg = R_ISCO) gives his Eq. 6, exponents 7/13, 4/13, -4/13, -27/26 and a prefactor near 5e10 Msun | a mismatch in an exponent means the formula is not what it is quoted as |
+| E2 | the Hills mass for the Sun (non-spinning hole, r_t = R (M/M*)^(1/3) against 2GM/c^2) is about 1e8 Msun | a value off by more than a factor 3 means the quoted scale is wrong |
+| E3 | hence three regimes: below about 1e8 Msun a dormant hole relights by tidal disruption and by gas; from 1e8 to M_max by gas only; above 2.7e11 Msun never as a disc | a securely measured luminous disc above 2.7e11 Msun (T1); a tidal flare of a main-sequence star from a hole securely above its Hills mass (spin allowed) |
+| E4 | on the data: the tidal-flare hosts' hole masses cut off near the Hills mass; quasar virial masses do not reach 2.7e11 Msun (lead L-1) | as E3 |
+
+E1 and E2 are computations and are run now. E4 needs a tidal-flare host-mass catalogue and B1 (the virial masses) and is left to T1. What H_E adds to H_B is the reason for the cutoff in the owner's terms, and the separate Hills scale for reactivation.
+
+### 10.1 Result of E1 and E2 (2026-12-16; `physics.king_mmax_derived`, `physics.hills_mass_msun`, tests in `tests/test_physics.py`)
+
+- **E1 held.** Setting R_sg (Eq. 4) equal to R_ISCO = 5 f5 GM/c^2 (Eq. 5) and solving exactly gives M_max = 5.12e10 Msun. The exponents are 7/13, 4/13, -4/13 and -27/26, exactly those of Eq. 6. With f5 = 0.2 (maximal prograde spin; f5 is inferred from the ratio 2.7e11/5e10, King does not state it) the result is 2.72e11 Msun, King's absolute maximum. One small discrepancy: King writes R_ISCO = 7.7e13 M8 f5 cm, but 5GM/c^2 for 1e8 Msun is 7.38e13 cm, 4 % less. With his number M_max would be 4.9e10. Neither matters at the precision of the limit; the discrepancy is recorded, not resolved.
+- **E2 held.** The Hills mass is 1.14e8 Msun for the Sun, 3.4e7 for a 0.3 Msun dwarf of 0.3 Rsun, and 3.6e9 for a 10 Rsun giant of 1 Msun (non-spinning, order-unity factors dropped). This is DERIVED.
+- **E3 as stated** (three regimes) therefore stands as a derived statement. E4, the data test, is untouched.
+- **What it says to the owner.** "The tensor no longer withstands the mass" has an exact counterpart: Toomre's Q, the ratio of the disc's pressure support to its self-gravity, falls below 1 everywhere outside the innermost stable orbit once M > M_max. Such a hole may still grow, but not as a quasar. For holes heavier than 5e10 to 2.7e11 Msun the quasar phase is the last luminous stage. For every lighter hole it is a phase that can recur (H_B, H_C1).
+
