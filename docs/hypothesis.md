@@ -101,3 +101,9 @@ E1 and E2 are computations and are run now. E4 needs a tidal-flare host-mass cat
 - **E3 as stated** (three regimes) therefore stands as a derived statement. E4, the data test, is untouched.
 - **What it says to the owner.** "The tensor no longer withstands the mass" has an exact counterpart: Toomre's Q, the ratio of the disc's pressure support to its self-gravity, falls below 1 everywhere outside the innermost stable orbit once M > M_max. Such a hole may still grow, but not as a quasar. For holes heavier than 5e10 to 2.7e11 Msun the quasar phase is the last luminous stage. For every lighter hole it is a phase that can recur (H_B, H_C1).
 
+### 10.2 E4, tidal half: ZTF hosts against the Hills mass (2026-12-16; `tests/test_tde_hills.py`, data in `data/yao2023/`)
+
+- **Data.** 33 hole masses of the flux-limited ZTF tidal-flare sample (Yao et al. 2023, Table 5), read at the agent-HTML level, not level D. The masses come from host scaling relations, not dynamics.
+- **Result.** The largest is AT2020acka at 10^(8.23 +- 0.40). It is 0.43 sigma above our Hills mass for the Sun, 10^8.06, so no host lies securely above it. Five of the 33 lie above 10^7.5 and none above 10^8.3. Yao et al. give the same Hills mass, 1.1e8 Msun (their Eq. 6), as our own derivation. They report that the mass function drops from 10^7.4 to 10^8.2 and call it "consistent with ... direct capture of hydrogen-burning stars". They also note that AT2020acka needs a massive star (m* >= 4) or a spinning hole.
+- **Standing.** The data agree with E4 but do not test it here: there is no null of our own. Without the horizon, a flux-limited sample would also hold few heavy hosts, because heavy holes are rare and the rate per galaxy falls as M^(-1/4) (Yao Eq. 20). The drop is Yao's result, not ours. The kill condition of E3, a main-sequence flare securely above its Hills mass, is not met, but scaling-relation masses with 0.3 to 0.5 dex errors could not meet it securely anyway.
+
