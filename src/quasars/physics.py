@@ -101,3 +101,33 @@ def horizon_density_over_planck(m_msun):
     m = np.asarray(m_msun) * M_SUN
     rs = r_schwarzschild(m_msun)
     return m / (4 / 3 * np.pi * rs**3) / planck_density()
+
+
+def isco_kerr(a):
+    """Prograde ISCO radius in GM/c^2 (Bardeen, Press and Teukolsky 1972 formula; own implementation)."""
+    z1 = 1 + (1 - a * a) ** (1 / 3) * ((1 + a) ** (1 / 3) + (1 - a) ** (1 / 3))
+    z2 = np.sqrt(3 * a * a + z1 * z1)
+    return 3 + z2 - np.sqrt((3 - z1) * (3 + z1 + 2 * z2))
+
+
+def eta_kerr(a):
+    """Radiative efficiency 1 - E_isco of a thin disc, E_isco = sqrt(1 - 2/(3 r_isco)) (r in GM/c^2)."""
+    return 1 - np.sqrt(1 - 2 / (3 * isco_kerr(a)))
+
+
+def king_mmax_spin(a, lam=1.0, alpha_01=1.0):
+    """M_max with R_ISCO and eta taken from the spin (H_E, E5): King's Eqs. 4 and 5 with f5 = r_isco(a)/5, eta(a)."""
+    return king_mmax_derived(alpha_01=alpha_01, eta_01=eta_kerr(a) / 0.1, lam=lam, f5=isco_kerr(a) / 5)
+
+
+def spin_needed(m_msun, lam=1.0):
+    """Smallest prograde spin a in [0, 0.998] with M_max(a, lam) >= m (bisection); None if even a = 0.998 is not enough."""
+    if king_mmax_spin(0.0, lam) >= m_msun:
+        return 0.0
+    if king_mmax_spin(0.998, lam) < m_msun:
+        return None
+    lo, hi = 0.0, 0.998
+    for _ in range(60):
+        mid = 0.5 * (lo + hi)
+        lo, hi = (lo, mid) if king_mmax_spin(mid, lam) >= m_msun else (mid, hi)
+    return hi

@@ -107,3 +107,21 @@ E1 and E2 are computations and are run now. E4 needs a tidal-flare host-mass cat
 - **Result.** The largest is AT2020acka at 10^(8.23 +- 0.40). It is 0.43 sigma above our Hills mass for the Sun, 10^8.06, so no host lies securely above it. Five of the 33 lie above 10^7.5 and none above 10^8.3. Yao et al. give the same Hills mass, 1.1e8 Msun (their Eq. 6), as our own derivation. They report that the mass function drops from 10^7.4 to 10^8.2 and call it "consistent with ... direct capture of hydrogen-burning stars". They also note that AT2020acka needs a massive star (m* >= 4) or a spinning hole.
 - **Standing.** The data agree with E4 but do not test it here: there is no null of our own. Without the horizon, a flux-limited sample would also hold few heavy hosts, because heavy holes are rare and the rate per galaxy falls as M^(-1/4) (Yao Eq. 20). The drop is Yao's result, not ours. The kill condition of E3, a main-sequence flare securely above its Hills mass, is not met, but scaling-relation masses with 0.3 to 0.5 dex errors could not meet it securely anyway.
 
+### 10.3 E5 registered (2026-12-16, before the computation): what H_E asks of the four quasars of lead L-1
+
+Four DR16Q quasars have an Eddington floor above 5e10 Msun; the largest is 7.2e10, J003514.72+151504.1 at z = 5.1. The floor assumes L = L_Edd. Under H_E a quasar shines only if its hole lies below M_max(a, lambda). The true mass is floor/lambda and M_max grows only as lambda^(-4/13), so lambda = 1 is the most permissive case. The spin enters through R_ISCO and eta. Here they are taken from the Bardeen, Press and Teukolsky ISCO formula (own computation) rather than from King's f5(a), which has not been read (King and Pringle 2006). Prediction, written before the computation: at lambda = 1 the four need prograde spin a >= 0.5 to 0.8. If the floors are lowered by their 0.3 dex bolometric uncertainty, none needs a spin above 0.5. Kill: a floor that needs a > 0.998 (the Thorne limit) at lambda = 1, from a secure mass.
+
+#### Result of E5 (`physics.spin_needed`; floors from `data/derived/quasars_dr16q_floor.csv.gz`, built by `scripts/build_catalogue.py`)
+
+| quasar (DR16Q) | z | Eddington floor (Msun) | spin needed at lambda = 1 | with the floor 0.3 dex lower |
+|---|---|---|---|---|
+| J003514.72+151504.1 | 5.108 | 7.23e10 | 0.66 | 0.02 |
+| J011540.51+035643.3 | 4.189 | 5.26e10 | 0.43 | 0 |
+| J143917.47+393242.8 | 4.174 | 5.14e10 | 0.41 | 0 |
+| J155152.46+191104.0 | 2.850 | 5.08e10 | 0.40 | 0 |
+
+- **Prediction partly refuted.** Three of the four need a ≈ 0.4, below the predicted 0.5. The largest needs 0.66.
+- **The second half held.** With the floors 0.3 dex lower, none needs more than 0.02.
+- **The self-consistent M_max.** With the spin entering through both R_ISCO and eta, M_max is 3.6e10 at a = 0, 6.6e10 at a = 0.6 and 3.1e11 at a = 0.998. King's normalisation, 5e10 at "a ~ 0.6", lies 25 % below this a = 0.6 value. The difference is recorded, not resolved; his f5(a) and eta(a) relations (King and Pringle 2006) have not been read.
+- **What it says.** H_E survives lead L-1. The four floors ask only for a moderate prograde spin, or for a floor near its lower uncertainty. A virial mass well above the floor (B1) would be the real test: M = floor/lambda with lambda < 1 raises the needed spin quickly.
+
