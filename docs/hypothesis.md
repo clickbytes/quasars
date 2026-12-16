@@ -94,3 +94,10 @@ Precise form. An accretion disc shines only where its own pressure holds it agai
 
 E1 and E2 are computations and are run now. E4 needs a tidal-flare host-mass catalogue and B1 (the virial masses) and is left to T1. What H_E adds to H_B is the reason for the cutoff in the owner's terms, and the separate Hills scale for reactivation.
 
+### 10.1 Result of E1 and E2 (2026-12-16; `physics.king_mmax_derived`, `physics.hills_mass_msun`, tests in `tests/test_physics.py`)
+
+- **E1 held.** Setting R_sg (Eq. 4) equal to R_ISCO = 5 f5 GM/c^2 (Eq. 5) and solving exactly gives M_max = 5.12e10 Msun. The exponents are 7/13, 4/13, -4/13 and -27/26, exactly those of Eq. 6. With f5 = 0.2 (maximal prograde spin; f5 is inferred from the ratio 2.7e11/5e10, King does not state it) the result is 2.72e11 Msun, King's absolute maximum. One small discrepancy: King writes R_ISCO = 7.7e13 M8 f5 cm, but 5GM/c^2 for 1e8 Msun is 7.38e13 cm, 4 % less. With his number M_max would be 4.9e10. Neither matters at the precision of the limit; the discrepancy is recorded, not resolved.
+- **E2 held.** The Hills mass is 1.14e8 Msun for the Sun, 3.4e7 for a 0.3 Msun dwarf of 0.3 Rsun, and 3.6e9 for a 10 Rsun giant of 1 Msun (non-spinning, order-unity factors dropped). This is DERIVED.
+- **E3 as stated** (three regimes) therefore stands as a derived statement. E4, the data test, is untouched.
+- **What it says to the owner.** "The tensor no longer withstands the mass" has an exact counterpart: Toomre's Q, the ratio of the disc's pressure support to its self-gravity, falls below 1 everywhere outside the innermost stable orbit once M > M_max. Such a hole may still grow, but not as a quasar. For holes heavier than 5e10 to 2.7e11 Msun the quasar phase is the last luminous stage. For every lighter hole it is a phase that can recur (H_B, H_C1).
+
