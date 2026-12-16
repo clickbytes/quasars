@@ -14,3 +14,5 @@
 - 2026-12-16 H_E prior work: King 2016 already states that holes above M_max cannot become luminous accretors again; citation (MNRAS Letters 456, L109, doi 10.1093/mnrasl/slv186) confirmed by search.
 - 2026-12-16 H_E 10.5: King 2016's "f5 = 1 at a = 0.6" and "2.7e11 at a = 1" do not follow from the King and Pringle 2006 relations he cites (a = 0.29 and 4.1e11); recorded, not resolved.
 - 2026-12-16 H_E 10.5 read level raised to own reading of both arXiv PDFs (hashes recorded); the mismatches stand.
+
+- 2026-12-16 H_E 10.6: Wu and Shen (2022) virial masses. Only two of the four L-1 quasars have a mass; with the catalogue L_bol all four floors lie below M_max(a = 0) (the L-1 anomaly depends on the bolometric correction); of 745,962 masses, 20 need spin > 0 (largest 0.85), none exceeds M_max(a = 0.998). scripts/virial_masses.py, scripts/scan_virial.py; the 1.3 GB catalogue is not committed (SHA256 recorded).

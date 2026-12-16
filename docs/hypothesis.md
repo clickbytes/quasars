@@ -172,3 +172,28 @@ Four DR16Q quasars have an Eddington floor above 5e10 Msun; the largest is 7.2e1
 - **The quoted passages agree with the HTML reading:** Eq. 5 with 7.7 × 10¹³ M₈f₅ cm, "f₅ ≃ 1 … a ≃ 0.6", the pointer to "relations 9 and 11 in King & Pringle, 2006", and relations (9) and (11).
 - **The three mismatches of 10.5 stand.** They are now confirmed at this reading level, but not resolved.
 
+
+
+### 10.6 Virial masses: H_E against the Wu and Shen (2022) catalogue (2026-12-16; `scripts/virial_masses.py`, `scripts/scan_virial.py`)
+
+Prediction, written before the lookup (SIRA nodes A150, A149, A148): at least three of the four L-1 quasars have a virial mass in the catalogue; if the masses lie 0.3 dex or more below the Eddington floors the needed spin is at most 0.02; kill: a virial mass above the a = 1 limit.
+
+Data: `dr16q_prop_May01_2024.fits.gz`, 1,326.6 MB, SHA256 97b3b5ec3a7cdd598cf5745540ce0ce36bdc0b0b0b34a67696d59d9f81b287fa, from quasar.astro.illinois.edu/paper_data/DR16Q/ (the repository README names the address; read level D for the table; not committed). 750,414 rows, of which 745,962 have a virial mass (LOGMBH > 5, error between 0 and 5).
+
+**The four L-1 quasars (the catalogue's L_bol and masses, M_max from `physics.king_mmax_spin`).**
+
+| quasar | z_sys | log L_bol | floor from this L_bol | log M (line) | lambda | spin needed at its own lambda |
+|---|---|---|---|---|---|---|
+| J003514.72+151504.1 | 5.19 | 48.37 | 1.9e10 | 11.25 +- 0.16 (C IV) | 0.104 | 0.77 (0.96 at lambda = 1) |
+| J155152.46+191104.0 | 2.85 | 48.20 | 1.3e10 | 10.47 +- 0.11 (C IV) | 0.43 | 0 |
+| J011540.51+035643.3 | 4.19 | 48.27 | 1.5e10 | none | | floor needs 0 |
+| J143917.47+393242.8 | 4.26 | 48.46 | 2.3e10 | none | | floor needs 0 |
+
+**The prediction was partly refuted.** Only two of the four have a virial mass (both C IV); the other two have a luminosity but no mass in the catalogue (their line was not usable). The "0.02" half is moot: the catalogue's L_bol is 0.35 to 0.60 dex below the L_bol behind the E5 floors (7.2e10 became 1.9e10, 5.3e10 became 1.5e10, 5.1e10 became 2.3e10, 5.1e10 became 1.3e10), and all four floors are then below M_max(a = 0, lambda = 1) = 3.6e10, so none needs any spin. The L-1 "anomaly" depends on the bolometric correction: it does not survive a change of L_bol of the size the E5 table already allowed (0.3 dex) plus a little more. Which L_bol is right is not decided here (the E5 floors used a different, M_I-based, luminosity; the catalogue's uses the 3000 A continuum).
+
+**The whole catalogue (screen).** With lambda = L_bol / (1.26e38 M) capped at 1 and M_max(a, lambda): 20 of 745,962 quasars have a virial mass above M_max(a = 0, own lambda), so they would need a prograde spin; **none lies above M_max(a = 0.998, own lambda)**, and none is above the lambda = 1 limit of 3.1e11 (the largest log M in the catalogue is below 11.5). H_E is therefore not refuted by the virial masses, and the kill condition did not trigger. Seventeen of the twenty are C IV masses, three are Mg II; the largest needed spin is 0.85 (J223528.60+181635.5, z = 4.32, log M = 11.47 +- 0.30, C IV, lambda = 0.04), then J003514.72+151504.1 at 0.77.
+
+**What this does and does not say.**
+- It does not test H_E: single-epoch virial masses scatter by about 0.4 dex (more for C IV at high z), so the high tail is biased upward; 20 objects above M_max(a = 0) are expected from scatter alone if the true masses sit at or below it. The screen can refute H_E only if a mass lies above a = 0.998 by more than its scatter; none does.
+- It does give H_E something to say: if the true masses of the 20 are as listed, they are the ones that need a prograde spin of 0.1 to 0.85, a number the spin of a quasar at that mass can be asked about. The three Mg II cases (J220445.27+003141.8 at 0.47, J084044.41+363327.8 at 0.24, J160827.08+075811.5 at 0.16, the last with a zero-valued error in the catalogue) are the ones with the more reliable line.
+- Caveats: the catalogue's "error" columns can be zero (placeholder), so they are not used; the 1.26e38 convention for the Eddington luminosity matches the E5 floors; L_bol for z < 0.7 has a known flaw (the catalogue README, May 2025), which does not affect these z > 1 objects.
