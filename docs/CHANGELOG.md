@@ -13,3 +13,4 @@
 - 2026-12-16 H_E E5: Kerr ISCO and efficiency, spin_needed; the four L-1 quasars need a = 0.40 to 0.66 at lambda = 1 (prediction 0.5 to 0.8 partly refuted), none above 0.02 with floors 0.3 dex lower.
 - 2026-12-16 H_E prior work: King 2016 already states that holes above M_max cannot become luminous accretors again; citation (MNRAS Letters 456, L109, doi 10.1093/mnrasl/slv186) confirmed by search.
 - 2026-12-16 H_E 10.5: King 2016's "f5 = 1 at a = 0.6" and "2.7e11 at a = 1" do not follow from the King and Pringle 2006 relations he cites (a = 0.29 and 4.1e11); recorded, not resolved.
+- 2026-12-16 H_E 10.5 read level raised to own reading of both arXiv PDFs (hashes recorded); the mismatches stand.

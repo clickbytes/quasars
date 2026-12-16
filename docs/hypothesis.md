@@ -162,3 +162,13 @@ Four DR16Q quasars have an Eddington floor above 5e10 Msun; the largest is 7.2e1
 - **The conclusion of E5 does not change.** The four L-1 floors need a = 0.40 to 0.66 under relations 9 and 11. Under King's stated "a ≃ 0.6 for f₅ = 1" they would need less.
 - **Not yet read.** The published PDF of either paper.
 
+**Read level of 10.5 raised (2026-12-16, later): own reading of the arXiv PDF text.**
+
+| Paper | PDF | SHA256 |
+|---|---|---|
+| King 2016 | arXiv:1511.08502v2, 5 pages | 422b3fdf8db369e30d736e89a5983409ee339e6190c0bf98d9fa862de43938ff |
+| King and Pringle 2006 | arXiv:astro-ph/0609598v1, 3 pages | 248e27877773d7282b613585c6cdeff637824bb5ce644b8cc3f90d8e4d1fc0b2 |
+
+- **The quoted passages agree with the HTML reading:** Eq. 5 with 7.7 × 10¹³ M₈f₅ cm, "f₅ ≃ 1 … a ≃ 0.6", the pointer to "relations 9 and 11 in King & Pringle, 2006", and relations (9) and (11).
+- **The three mismatches of 10.5 stand.** They are now confirmed at this reading level, but not resolved.
+
