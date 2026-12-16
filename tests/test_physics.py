@@ -65,3 +65,18 @@ def test_hills_mass_of_the_sun():                 # H_E, E2: about 1e8 Msun
 def test_no_disc_above_king_mass():               # failure test: above M_max the disc lies wholly outside R_sg
     m = 1.01 * p.king_mmax_derived()
     assert p.king_isco_cm(m) > p.king_rsg_cm(m)
+
+def test_kerr_isco_and_efficiency():               # Bardeen-Press-Teukolsky: 6 at a = 0, 1 at a = 1; eta(0) = 5.72 %
+    assert np.isclose(p.isco_kerr(0.0), 6.0) and np.isclose(p.isco_kerr(1.0), 1.0)
+    assert np.isclose(p.isco_kerr(0.6), 3.829, atol=1e-3) and np.isclose(p.eta_kerr(0.0), 0.0572, atol=1e-4)
+
+
+def test_spin_needed_by_l1_floors():                # H_E, E5: the four L-1 floors at lambda = 1
+    need = [p.spin_needed(m) for m in (7.228e10, 5.260e10, 5.140e10, 5.082e10)]
+    assert 0.65 < need[0] < 0.67 and all(0.39 < x < 0.44 for x in need[1:])
+    assert all(p.spin_needed(m / 10 ** 0.3) < 0.05 for m in (7.228e10, 5.260e10))
+
+
+def test_no_spin_is_enough_above_the_thorne_limit_mass():   # failure test: above M_max(0.998) there is no solution
+    assert p.spin_needed(1.01 * p.king_mmax_spin(0.998)) is None
+
