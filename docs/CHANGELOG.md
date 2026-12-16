@@ -26,3 +26,5 @@
 - 2026-12-16 H_E 10.10: the 0.50 dex offset is a constant factor of about 3 in lbol_from_mi_z2 (the code's nu L_nu(2500) exceeds the catalogue's measured one by 0.45 to 0.48 dex at every M_I; the bolometric correction matches); the L-1 anomaly was my error. Code not yet corrected (SIRA A172).
 
 - 2026-12-16 physics.lbol_from_mi_z2 corrected by 1/(1 + z_ref) = 1/3 with a test against the catalogue medians; summary table rebuild pending (SIRA A172).
+
+- 2026-12-16 catalogue/quasars_dr16q_summary.csv rebuilt with the corrected luminosity: largest floor 2.4e10, none above King's absolute maximum; lead L-1 closed as an error of the conversion.
