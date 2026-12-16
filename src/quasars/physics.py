@@ -80,6 +80,7 @@ def hills_mass_msun(r_star_rsun=1.0, m_star_msun=1.0):
 
 # Bolometric correction used for the DR16Q floor (memory: Richards et al. 2006 / Shen et al. 2011 value at 3000 A; ~0.2 dex uncertain)
 BC_I_Z2 = 5.15
+Z_REF_MI = 2.0  # reference redshift of the DR16Q M_I (K-corrections to z = 2)
 NU_I_Z2 = c / 2500e-10  # i-band at z=2 is rest ~2500 A: nu = c/lambda
 
 
@@ -88,7 +89,9 @@ def lbol_from_mi_z2(m_i):
     m_i = np.asarray(m_i, dtype=float)
     d10 = 10 * C.parsec
     l_nu = 4 * np.pi * d10**2 * 10 ** (-0.4 * (m_i + 48.6)) * 1e-3 * 1e0  # erg/s/cm2/Hz -> W/m2/Hz (1e-7 / 1e-4 = 1e-3)
-    return BC_I_Z2 * NU_I_Z2 * l_nu * 1.0
+    # Correction 2026-12-16 (docs/hypothesis.md 10.10, SIRA A171): the measured nu L_nu(2500 A) of the Wu and Shen (2022) catalogue is lower than nu L_nu from M_i(z=2) by
+    # 0.45 to 0.48 dex at every M_i, a constant factor of about 3 = 1 + z_ref (z_ref = 2). Empirical; the derivation from Richards et al. (2006) is still open.
+    return BC_I_Z2 * NU_I_Z2 * l_nu / (1 + Z_REF_MI)
 
 
 def planck_density():

@@ -86,3 +86,8 @@ def test_isco_inverts_king_pringle_relation_11():  # King & Pringle 2006 eq. 11:
         assert np.isclose(np.sqrt(x) / 3 * (4 - np.sqrt(3 * x - 2)), a, atol=1e-9)
     assert np.isclose(np.sqrt(5) / 3 * (4 - np.sqrt(13)), 0.294, atol=1e-3)   # f5 = 1 is a = 0.29, not 0.6
 
+
+def test_lbol_from_mi_matches_catalogue_medians():
+    """Wu and Shen (2022) medians for 1.5 < z < 3 quasars: M_I = -27 has log L_bol = 46.67 and M_I = -25 has 45.92 (computed 2026-12-16, docs/hypothesis.md 10.10). Before the factor-3 correction the function gave 47.16 and 46.42."""
+    for m_i, expected in ((-27.0, 46.67), (-25.0, 45.92)):
+        assert abs(np.log10(p.lbol_from_mi_z2(m_i) * 1e7) - expected) < 0.1

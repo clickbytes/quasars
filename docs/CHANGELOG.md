@@ -24,3 +24,5 @@
 - 2026-12-16 H_E 10.9: the repository's M_I-based L_bol is +0.50 dex (spread 0.20) above the Wu and Shen catalogue L_bol for 748,573 quasars, at all redshifts; the E5 floors are on that scale; cause found in 10.10 (a factor of about 3; SIRA A171, A172).
 
 - 2026-12-16 H_E 10.10: the 0.50 dex offset is a constant factor of about 3 in lbol_from_mi_z2 (the code's nu L_nu(2500) exceeds the catalogue's measured one by 0.45 to 0.48 dex at every M_I; the bolometric correction matches); the L-1 anomaly was my error. Code not yet corrected (SIRA A172).
+
+- 2026-12-16 physics.lbol_from_mi_z2 corrected by 1/(1 + z_ref) = 1/3 with a test against the catalogue medians; summary table rebuild pending (SIRA A172).
