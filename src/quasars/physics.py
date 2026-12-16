@@ -90,7 +90,8 @@ def lbol_from_mi_z2(m_i):
     d10 = 10 * C.parsec
     l_nu = 4 * np.pi * d10**2 * 10 ** (-0.4 * (m_i + 48.6)) * 1e-3 * 1e0  # erg/s/cm2/Hz -> W/m2/Hz (1e-7 / 1e-4 = 1e-3)
     # Correction 2026-12-16 (docs/hypothesis.md 10.10, SIRA A171): the measured nu L_nu(2500 A) of the Wu and Shen (2022) catalogue is lower than nu L_nu from M_i(z=2) by
-    # 0.45 to 0.48 dex at every M_i, a constant factor of about 3 = 1 + z_ref (z_ref = 2). Empirical; the derivation from Richards et al. (2006) is still open.
+    # 0.45 to 0.48 dex at every M_i, a constant factor of about 3 = 1 + z_ref (z_ref = 2). Derived (docs/hypothesis.md 10.11, SIRA A175): Richards et al. (2006)
+    # Eq. 4, log(L_nu(2500 A) / 4 pi d^2) = -0.4 [M_i(z=2) + 48.60 + 2.5 log(1+2)], d = 10 pc; the last term is the z = 2 bandpass width.
     return BC_I_Z2 * NU_I_Z2 * l_nu / (1 + Z_REF_MI)
 
 
