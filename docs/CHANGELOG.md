@@ -16,3 +16,5 @@
 - 2026-12-16 H_E 10.5 read level raised to own reading of both arXiv PDFs (hashes recorded); the mismatches stand.
 
 - 2026-12-16 H_E 10.6: Wu and Shen (2022) virial masses. Only two of the four L-1 quasars have a mass; with the catalogue L_bol all four floors lie below M_max(a = 0) (the L-1 anomaly depends on the bolometric correction); of 745,962 masses, 20 need spin > 0 (largest 0.85), none exceeds M_max(a = 0.998). scripts/virial_masses.py, scripts/scan_virial.py; the 1.3 GB catalogue is not committed (SHA256 recorded).
+
+- 2026-12-16 H_E 10.7: a Gaussian scatter model expects 0.4 to 0.8 masses above M_max(a = 0) against 16 observed, but the tail at fixed L_bol is 10 to 200 times heavier than Gaussian in both C IV and Mg II, so the model is rejected and the 20 are neither shown real nor shown artefact. scripts/bias_model.py.
