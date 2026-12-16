@@ -35,3 +35,5 @@ No Eddington-ratio axis for stellar holes and SMBH beyond SDSS-RM; no T1 run (ne
 
 ## Next
 Iteration 2: G0. In parallel: add Bentz and Katz reverberation AGN, BlackCAT dynamical masses, other Kormendy and Ho tables; try to obtain the Wu and Shen 2022 table from a reachable host.
+
+Correction 2026-12-16: the floors in this report were 3 times too high, see docs/hypothesis.md 10.10.

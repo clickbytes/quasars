@@ -42,3 +42,12 @@ Read: the abstracts as served by the arXiv API (read level: **own reading of the
 | Smolin 1992, Did the universe evolve? | 10.1088/0264-9381/9/1/016 | cosmological natural selection (memory) |
 
 Not found in Crossref and so not cited: Novikov and Ne'eman delayed-core models of quasars (1964 to 1965).
+
+## H_E sources, 2026-12-16 (read levels as stated per row)
+
+| ref | DOI or id | bears on | what it is said to show (read level) |
+|---|---|---|---|
+| Wu and Shen 2022, ApJS: catalogue of DR16Q quasar properties | 10.3847/1538-4365/ac9ead; arXiv:2209.03987 | H_E | virial black-hole masses and L_bol for DR16Q quasars, 745,962 with a virial mass. File `dr16q_prop_May01_2024.fits.gz`, SHA256 97b3b5ec3a7cdd598cf5745540ce0ce36bdc0b0b0b34a67696d59d9f81b287fa. Read level: catalogue table read (level D; own computations in `docs/hypothesis.md` 10.6 to 10.8); paper abstract and repository README read by search and fetch |
+| Jun et al. 2017, "The Most Massive Active Galactic Nuclei at 1 < z < 2", arXiv:1611.04468 (DOI not checked) | arXiv:1611.04468 | H_E (reliability of UV masses) | near-infrared spectra of 26 SDSS quasars with UV masses near 1e10; cautions against masses from lines wider than 8000 km/s. None of our candidates is among its targets. Read level: own reading of the PDF (SHA256 prefix 5f9e4568ace4ff16) |
+| Dietrich et al. 2009, arXiv:0901.3378 (DOI not checked) | arXiv:0901.3378 | H_E (choice of line) | C IV masses about 60 percent lower than H beta on average. Read level: search level only |
+| GNIRS-DQS, arXiv:2011.10895 (DOI not checked) | arXiv:2011.10895 | H_E (near-infrared masses, next step) | near-infrared spectroscopy of high-redshift quasars. Read level: search level only; its content is not recorded here beyond that |

@@ -70,3 +70,5 @@ Renumbered on 2026-12-07 at the owner's request: the hypothesis "are quasars the
 ## Iterations 5 and 6
 
 Timeline (`timeline/timeline.csv`, tags MEASURED / DERIVED / HYPOTHESIS, each with source and read level) and T3 (described, not gated). L1 and L2 are literature only; they close by citation or record what is in print. DOIs are checked in Crossref and for retractions before citation.
+
+**2026-12-16, H_E checks 10.6 to 10.10.** Done: the four L-1 quasars and the whole Wu and Shen (2022) catalogue screened against M_max (10.6); a Gaussian scatter model of the mass tail rejected (10.7); the 20 candidates tested for a measurable line (10.8: 9 of 18 without one, 0 of 24 controls); the repository's L_bol found 0.50 dex above the catalogue's, the cause a factor 3 in `lbol_from_mi_z2` (10.9, 10.10), corrected with a test and the summary table rebuilt (no floor above M_max(a = 0)). Next: derive the factor 3 from Richards et al. 2006; independent near-infrared masses for the seven candidates with a normal line. The lognormal null of iteration 4 should be revisited in the light of 10.7.

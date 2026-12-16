@@ -25,7 +25,7 @@ ROOT
 |      2.6 C2 RAR fit to SPARC reproduces g-dagger; planted-signal positive control; kill: failure stops T2 and RAR
 +-- WAVE 3 tests
 |    3.1 D T2 cold bodies (iter-6-t2; needs C): exoplanets, brown dwarfs, Gaia white dwarfs; split stated before the run; null: random radius, same selection
-|    3.2 E T1 King cutoff (iter-7-t1; needs B1 and own reading of King 2016): kill = securely measured luminous hole above 2.7e11 Msun; "undecided" allowed; follows lead L-1
+|    3.2 E T1 King cutoff (iter-7-t1; needs B1 and own reading of King 2016): kill = securely measured luminous hole above 2.7e11 Msun; "undecided" allowed; follows lead L-1, closed 2026-12-16 as an error of the luminosity conversion (`docs/hypothesis.md` 10.10)
 +-- WAVE 4 description and timeline, in parallel
 |    4.1 F T3 fuel axis (iter-8-fuel): Eddington ratio quasars -> Seyferts -> LINERs -> Sgr A* -> wandering -> lone stellar; Bondi-Hoyle recomputed
 |    4.2 G timeline (iter-9-timeline): timeline.csv + figure 1e-43 s to 1e100 yr, MEASURED / DERIVED / HYPOTHESIS, read level per row,
@@ -38,3 +38,5 @@ ROOT
 Dependencies: 1 -> (2.1-2.4 parallel with 2.5-2.6) -> 3.1 (after C), 3.2 (after B1) -> 4.1, 4.2 -> 5.1 -> 5.2.
 
 Stop rule: when only owner decisions remain, or a step needs data this machine cannot reach (then recorded in `negatives.md` and the owner is asked for a mirror).
+
+**Open after 2026-12-16 (`docs/hypothesis.md` 10.6 to 10.10).** (a) Derive the factor 3 in `physics.lbol_from_mi_z2` from Richards et al. 2006; the match with log10 3 is empirical so far. (b) The seven candidates with a normal line (10.8) need independent masses from near-infrared spectra.
