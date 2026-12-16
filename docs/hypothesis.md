@@ -136,3 +136,29 @@ Four DR16Q quasars have an Eddington floor above 5e10 Msun; the largest is 7.2e1
   - the spin the four L-1 quasars need (E5).
   None of these is claimed as new either; E2 is Yao et al.'s Eq. 6 as well.
 
+### 10.5 King's spin normalisation against the relations he cites (2026-12-16; read level: agent reading of the ar5iv HTML of both papers)
+
+**What King 2016 states**
+
+- Eq. 5 is R_ISCO = f(a)GM/c² = 7.7 × 10¹³ M₈ f₅ cm.
+- f₅ = f/5, with "f₅ ≃ 1 corresponds to prograde accretion at moderate SMBH spin rates a ≃ 0.6".
+- For a = 1 "the normalization in (6) becomes 2.7 × 10¹¹ M☉".
+- η and f₅(a) are taken from relations 9 and 11 of King and Pringle 2006, *Growing supermassive black holes by chaotic accretion* (arXiv:astro-ph/0609598):
+  - (9) ε = 1 − [1 − 2/(3x)]^{1/2};
+  - (11) a = (x^{1/2}/3)[4 − (3x − 2)^{1/2}];
+  - here x is the ISCO radius in GM/c².
+
+**What those relations give**
+
+| Statement | From relations 9 and 11 | Ratio |
+|---|---|---|
+| f₅ = 1 at a ≈ 0.6 | x = 5 is a = 0.29; at a = 0.6, x = 3.83 and f₅ = 0.77 | spin off by a factor of 2 |
+| 2.7 × 10¹¹ M☉ at a = 1 | x = 1, ε = 0.423; Eq. 6 gives 4.1 × 10¹¹ M☉ | 1.5 |
+| 7.7 × 10¹³ cm for 5GM/c² at 10⁸ M☉ | 7.38 × 10¹³ cm | 1.043 |
+
+- `physics.isco_kerr` inverts relation 11 exactly at a = 0.6; a test was added.
+- **What the three mismatches mean.** Each is a mismatch between King's text and the relations he cites, not a fault in them. One explanation would be that f(a) and η(a) in his Figure 1 come from a source other than relations 9 and 11; this reading does not decide that.
+- **Which convention §10 uses.** E5 uses relations 9 and 11 together with Eq. 6, and states its normalisation separately.
+- **The conclusion of E5 does not change.** The four L-1 floors need a = 0.40 to 0.66 under relations 9 and 11. Under King's stated "a ≃ 0.6 for f₅ = 1" they would need less.
+- **Not yet read.** The published PDF of either paper.
+

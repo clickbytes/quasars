@@ -80,3 +80,9 @@ def test_spin_needed_by_l1_floors():                # H_E, E5: the four L-1 floo
 def test_no_spin_is_enough_above_the_thorne_limit_mass():   # failure test: above M_max(0.998) there is no solution
     assert p.spin_needed(1.01 * p.king_mmax_spin(0.998)) is None
 
+def test_isco_inverts_king_pringle_relation_11():  # King & Pringle 2006 eq. 11: a = (x^1/2 / 3)[4 - (3x - 2)^1/2]
+    for a in (0.0, 0.29, 0.6, 0.9, 0.998):
+        x = p.isco_kerr(a)
+        assert np.isclose(np.sqrt(x) / 3 * (4 - np.sqrt(3 * x - 2)), a, atol=1e-9)
+    assert np.isclose(np.sqrt(5) / 3 * (4 - np.sqrt(13)), 0.294, atol=1e-3)   # f5 = 1 is a = 0.29, not 0.6
+
